@@ -8,9 +8,7 @@ This is an n8n community node. It lets you decrypt resource data from the MS Gra
 [Operations](#operations)
 [Credentials](#credentials)
 [Compatibility](#compatibility)
-[Usage](#usage)
 [Resources](#resources)
-[Version history](#version-history)
 
 ## Installation
 
@@ -19,21 +17,21 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 ## Operations
 The node has two operations:
 1. **Decode** - decode encrypted payload. It also compares the signatures.
-2. **Generate Certificate Pair** - generate private key and self-signed x.509 public certificate for graph service (via node-forge library)
+2. **Generate Certificate Pair** - generate a private key and a self-signed X.509 public certificate for the graph service (via the node-forge library)
 
 ## Credentials
 
-This node requires private PEM certificate, that us linked to the change notification in order to decrypt resource data.
+This node requires a private PEM certificate that is linked to the change notification in order to decrypt resource data.
 
 ## Compatibility
 
 n8n v2.x and onwards
 
-[!NOTICE]
-the node uses non-default node-forge library for creation x.509 certificate.
+> [!IMPORTANT]
+> The node uses the non-default node-forge library for creating an X.509 certificate.
 
 ## Resources
 
 * [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
-[Changee Notification REST API](https://learn.microsoft.com/en-us/graph/api/resources/subscription?view=graph-rest-beta)
+* [Change Notification REST API](https://learn.microsoft.com/en-us/graph/api/resources/subscription?view=graph-rest-beta)
 * [Change Notification Decryption logic](https://learn.microsoft.com/en-us/graph/change-notifications-with-resource-data?tabs=csharp#decrypting-resource-data-from-change-notifications)
