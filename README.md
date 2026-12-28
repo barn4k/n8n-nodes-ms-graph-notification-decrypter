@@ -29,7 +29,7 @@ This node requires private PEM certificate, that us linked to the change notific
 
 n8n v2.x and onwards
 
-[!NOTICE]
+[!IMPORTANT]
 the node uses non-default node-forge library for creation x.509 certificate.
 
 ## Resources
