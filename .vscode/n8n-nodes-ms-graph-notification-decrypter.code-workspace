@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"folder-color.pathColors": [
+			{
+				"folderPath": "n8n-nodes-ms-graph-notification-decrypter\\dist\\",
+				"color": "foldercolorizer.color_afaf00"
+			},
+			{
+				"folderPath": "n8n-nodes-ms-graph-notification-decrypter\\credentials\\",
+				"color": "foldercolorizer.color_00af87"
+			},
+			{
+				"folderPath": "n8n-nodes-ms-graph-notification-decrypter\\nodes\\",
+				"color": "foldercolorizer.color_af87ff"
+			},
+			{
+				"folderPath": "n8n-nodes-ms-graph-notification-decrypter\\.vscode\\",
+				"color": "foldercolorizer.color_afafaf",
+				"badge": "SR"
+			}
+		]
+	}
+}

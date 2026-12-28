@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-ms-graph-notification-decrypter.msGraphNotificationDecrypter",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://learn.microsoft.com/en-us/graph/change-notifications-with-resource-data?tabs=csharp#decrypting-resource-data-from-change-notifications"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://learn.microsoft.com/en-us/graph/api/resources/subscription?view=graph-rest-beta"
+			}
+		]
+	}
+}
