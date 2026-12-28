@@ -1,6 +1,6 @@
 {
     "name": "n8n-nodes-ms-graph-notification-decrypter",
-    "version": "0.1.0-dev.1",
+    "version": "0.1.0-dev.2",
     "description": "Decrypt a Microsoft Graph notification using a private key",
     "license": "MIT",
     "homepage": "https://github.com/barn4k/n8n-nodes-ms-graph-notification-decrypter.git",
